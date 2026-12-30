@@ -79,7 +79,7 @@
     "rxjs-bdd": "2ff68e4b9c9c7266fd5e8a55cdb1f4939f43b42a",
     "rxjs-cf": "6d00d3510639b776df4fd953dabe6a1a630842b2",
     "rxjs-composable-behaviors": "41277d29f8fbce9fa694a7cdeb35388f67b502a6",
-    "rxjs-cse-glossary": "04c8435e5f08b2e29e53a029e706f9affb986366",
+    "rxjs-cse-glossary": "7ecd03d8e1f02f6c81735ea9420a009129602f9c",
     "rxjs-formal-way": "9034dadb805bf0a6e45801e05f2d83cf7290eca3",
     "rxjs-operator-redesign": "a07d74e9720cb25f4ef24a0fec6a5764825c5827",
     "rxjs-operator-renaming": "1b3e90f9427d1eeeb25717a63cb9f26b285816a5",
@@ -264,7 +264,7 @@
       "format": "tsv",
       "files": 1,
       "records": 993,
-      "url": "https://raw.githubusercontent.com/hansschenker/rxjs-cse-glossary/04c8435e5f08b2e29e53a029e706f9affb986366/data/terms.tsv"
+      "url": "https://raw.githubusercontent.com/hansschenker/rxjs-cse-glossary/7ecd03d8e1f02f6c81735ea9420a009129602f9c/data/terms.tsv"
     },
     {
       "id": "operator-names",
@@ -278,7 +278,7 @@
       "format": "tsv",
       "files": 1,
       "records": 110,
-      "url": "https://raw.githubusercontent.com/hansschenker/rxjs-cse-glossary/04c8435e5f08b2e29e53a029e706f9affb986366/data/operators.tsv"
+      "url": "https://raw.githubusercontent.com/hansschenker/rxjs-cse-glossary/7ecd03d8e1f02f6c81735ea9420a009129602f9c/data/operators.tsv"
     },
     {
       "id": "statements",
@@ -291,8 +291,8 @@
       "scope": "Numbers are one-based row positions without the header. Preserve Discussion versus Source.",
       "format": "tsv",
       "files": 1,
-      "records": 258,
-      "url": "https://raw.githubusercontent.com/hansschenker/rxjs-cse-glossary/04c8435e5f08b2e29e53a029e706f9affb986366/data/statements.tsv"
+      "records": 259,
+      "url": "https://raw.githubusercontent.com/hansschenker/rxjs-cse-glossary/7ecd03d8e1f02f6c81735ea9420a009129602f9c/data/statements.tsv"
     },
     {
       "id": "glossary-sources",
@@ -305,7 +305,7 @@
       "format": "json",
       "files": 1,
       "records": 89,
-      "url": "https://raw.githubusercontent.com/hansschenker/rxjs-cse-glossary/04c8435e5f08b2e29e53a029e706f9affb986366/data/sources.json"
+      "url": "https://raw.githubusercontent.com/hansschenker/rxjs-cse-glossary/7ecd03d8e1f02f6c81735ea9420a009129602f9c/data/sources.json"
     },
     {
       "id": "signatures",
