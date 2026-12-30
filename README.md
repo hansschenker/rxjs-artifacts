@@ -2,7 +2,9 @@
 
 Find an RxJS table by the question you remember. Each title opens the original table or its closest heading on GitHub. **Interactive** links open companion displays.
 
-[Download the searchable index](https://github.com/hansschenker/rxjs-artifacts/raw/refs/heads/main/index.html) · [How to add a table](#adding-a-table)
+**[Search the tables on netxpert.ch](https://netxpert.ch/rxjs-artifacts/)** · [Download the offline index](https://github.com/hansschenker/rxjs-artifacts/raw/refs/heads/main/index.html) · [How to add a table](#adding-a-table)
+
+Try [Family, Policy and Parameterization](https://netxpert.ch/rxjs-artifacts/#q=family+policy+parameterization) or [Composable Behaviors](https://netxpert.ch/rxjs-artifacts/#q=composable+behaviors). The address remembers your search and filters, so you can bookmark a comparison or share it with a reader.
 
 For the offline index, right-click the download link, choose **Save link as** and open `index.html` in a browser. The same method works for the HTML downloads below. Search works offline. The linked tables require a connection.
 
@@ -87,11 +89,19 @@ Use the original RxJS names in code. Teaching names such as `switchMapAll` descr
 | [Twelve families and their invariants](https://github.com/hansschenker/rxjs-operator-redesign/blob/main/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#twelve-families)<br>`rxjs-operator-redesign` | Follow each decision to a policy type, a usage example and a property test. Which history makes a value a duplicate? |
 | [Operator specifications](https://github.com/hansschenker/rxjs-operator-specs/blob/main/CATALOGUE.md#pipeable-exports)<br>`rxjs-operator-specs` | Look up an export by behavioral intent and follow its family link to the specification. Compare what opens the duration in `audit` and `auditTime`. |
 
+## Essential Statement
+
+> A valuable insight should be as easy to rediscover as it was difficult to discover.
+
+If you remember that Basel started at 30 ms in one run and 300 ms in another, search for [Basel](https://netxpert.ch/rxjs-artifacts/#q=Basel). The **Queue scope** table takes you back to the experiment.
+
 ## Adding a table
 
 Edit the relevant section of this README. Give each comparison one row, link to the closest heading on the source branch and describe one prediction the reader can check. Keep related web displays and downloads in the same row.
 
-Run `node build.mjs` to refresh the downloadable index from this README. Run `node build.mjs --check` to check that the two agree. No packages are needed.
+Run `node build.mjs` to refresh the index from this README. Run `node build.mjs --check` to check that the two agree. No packages are needed.
+
+The [portfolio workflow](https://github.com/hansschenker/hansschenker.github.io/blob/main/.github/workflows/pages.yml) checks and publishes the latest `main` version on each portfolio deployment.
 
 ---
 
