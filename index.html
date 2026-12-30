@@ -18,6 +18,8 @@ p{margin:.6rem 0 1.7rem;color:var(--muted)}
 a{color:var(--link);font-weight:650;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#cfc4e8;text-underline-offset:3px}
 a:hover{color:var(--rose);text-decoration-color:currentColor}
 a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #b32975;outline-offset:3px}
+#knowledge{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin:-.9rem 0 1.6rem;font-size:15px}
+#knowledge a+a{font-size:13px;color:var(--rose)}
 nav{display:grid;grid-template-columns:2fr 1.25fr 1fr auto;align-items:end;gap:14px}
 label{min-width:0;display:grid;gap:6px;font-weight:650;font-size:13px}
 input,select,button{font:400 15px system-ui,sans-serif;min-width:0;max-width:100%;height:44px;color:var(--ink);border-radius:7px;background:white;border:1px solid #bbb8cf;padding:0 12px}
@@ -78,6 +80,10 @@ footer{font-size:13px;color:var(--muted);padding:25px 0 40px;flex-wrap:wrap}
 </header>
 <h1>RxJS Artifacts</h1>
 <p>Search by topic, operator or repository. Bookmark the results or open a table on GitHub.</p>
+<div id="knowledge">
+<a href="https://github.com/hansschenker/rxjs-artifacts/blob/main/data/inventory.json" target="_blank" rel="noopener noreferrer">Machine-Readable Knowledge Inventory</a>
+<a href="https://raw.githubusercontent.com/hansschenker/rxjs-artifacts/main/data/inventory.json" target="_blank" rel="noopener noreferrer">Raw JSON</a>
+</div>
 <nav aria-label="Filter tables" hidden>
 <label>Search<input type="search" id="query" placeholder="Try switchMap, queue or rxjs-cf" autocomplete="off"></label>
 <label>Topic<select id="topic"><option value="">All topics</option></select></label>

@@ -11,6 +11,12 @@ Start with the question you can answer. If you know the job, look up an intentio
 
 The **30 December 2026** review groups 385 JSON and 4 tab-separated files from 22 public repositories into **50 datasets**. Two additional repositories supply the naming tables. The three CSVs above are generated here. The inventory keeps references to the source data and excludes package metadata, build settings, planning logs and redundant upstream snapshots.
 
+## Essential Statement
+
+> Humans condense knowledge into tables to recognize relationships. Machines condense knowledge into structured data to retrieve and compose relationships.
+
+[Essential Statement 259](https://netxpert.ch/rxjs-cse-glossary/statements.html#statement-259) in the RxJS CSE Glossary.
+
 ## Follow a decision
 
 A traveller types **Bern** while the lookup for **Ber** is still running. Only the newest search may update the display.
