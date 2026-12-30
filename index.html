@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RxJS Artifacts · Table index</title>
+<style>
+:root{color-scheme:light;--paper:#f8f8fb;--ink:#211b36;--muted:#5f5c73;--link:#4a2993;--rule:#dedde8;--rose:#aa1558;--wash:#f1eef9}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif}
+main{width:min(1160px,93%);margin:0 auto}
+header,nav,.summary,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header{margin:26px 0 34px}
+header span{display:inline-flex;gap:10px;align-items:center;letter-spacing:.13em;font-weight:750;text-transform:uppercase;color:var(--rose);font-size:12px}
+header a,footer a{font-size:14px}
+h1{margin:0;font:normal clamp(40px,6vw,64px)/1.07 Georgia,serif;letter-spacing:-.045em}
+p{margin:.6rem 0 1.7rem;color:var(--muted)}
+a{color:var(--link);font-weight:650;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#cfc4e8;text-underline-offset:3px}
+a:hover{color:var(--rose);text-decoration-color:currentColor}
+a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #b32975;outline-offset:3px}
+nav{display:grid;grid-template-columns:2fr 1.25fr 1fr auto;align-items:end;gap:14px}
+label{min-width:0;display:grid;gap:6px;font-weight:650;font-size:13px}
+input,select,button{font:400 15px system-ui,sans-serif;min-width:0;max-width:100%;height:44px;color:var(--ink);border-radius:7px;background:white;border:1px solid #bbb8cf;padding:0 12px}
+button{background:var(--ink);color:white;border-color:var(--ink);cursor:pointer;padding:0 22px;font-weight:650}
+button:hover{background:var(--link)}
+.summary{margin:21px 0 10px;color:var(--muted);font-size:14px}
+output{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}
+table{border-spacing:0;width:100%;background:white;border:1px solid var(--rule);border-radius:10px;font-size:15px;table-layout:fixed}
+th,td{text-align:left;vertical-align:top;padding:16px 20px;overflow-wrap:anywhere}
+th:first-child{width:30%}
+thead th:last-child{width:23%}
+thead th{background:var(--ink);color:white;font-size:13px;font-weight:600;padding-block:11px;position:sticky;top:0}
+thead th:first-child{border-top-left-radius:9px}thead th:last-child{border-top-right-radius:9px}
+tbody tr:not(:last-child) :is(th,td){border-bottom:1px solid var(--rule)}
+th[scope=rowgroup]{background:var(--wash);color:var(--link);padding-block:9px;font-size:13px;font-weight:750;letter-spacing:.03em}
+tr:hover :is(th[scope=row],td){background:#fbf9fe}
+th[scope=row] a{font-size:16px}
+small{display:block;color:var(--muted);font:12px/1.5 ui-monospace,monospace;margin-top:6px}
+code{color:#46336d;font-size:.94em}
+td a{display:inline-block;font-size:13px;margin:0 12px 4px 0}
+td a[href^="https://netxpert.ch/"]{color:var(--rose)}
+td a[href^="https://netxpert.ch/"]::after{content:' ↗︎'}
+#empty{padding:40px;text-align:center;background:white;border:1px solid var(--rule)}
+footer{font-size:13px;color:var(--muted);padding:25px 0 40px;flex-wrap:wrap}
+[hidden]{display:none!important}
+@media(max-width:900px){
+  nav{grid-template-columns:1fr 1fr auto}
+  label:first-child{grid-column:1/-1}
+  td,th{padding:14px}
+}
+@media(max-width:690px){
+  main{width:92%}
+  header{margin:20px 0 26px}header a,header span{font-size:11px}
+  nav{grid-template-columns:1fr 1fr;gap:10px}
+  input,select,button{font-size:16px;padding:0 6px}
+  button{grid-column:1/-1;height:40px}
+  .summary{flex-wrap:wrap;gap:4px}
+  table,tbody,tr,th,td{display:block}
+  th:first-child{width:auto}
+  thead{display:none}
+  th[scope=rowgroup]{position:sticky;top:0}
+  td,th{padding:8px 14px}
+  td:empty{display:none}
+  td a{margin-bottom:6px}
+  tbody tr:not(:last-child) :is(th,td){border:0}
+  tbody tr{border-bottom:1px solid var(--rule);padding-bottom:6px}
+  tbody tr:first-child{padding:0}
+  small{margin-top:2px}
+}
+@media print{nav,header,.summary{display:none}main{width:100%}tr{break-inside:avoid}thead th{position:static;color:black}table{font-size:10pt}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<span><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 2h6v6H1zM10 2h13v6H10zM1 11h6v4H1zM10 11h13v4H10zM1 18h6v4H1zM10 18h13v4H10z"/></svg>Table index</span>
+<a href="https://github.com/hansschenker/rxjs-artifacts">View on GitHub ↗︎</a>
+</header>
+<h1>RxJS Artifacts</h1>
+<p>Search offline by topic, operator or repository. Each title opens the original on GitHub.</p>
+<nav aria-label="Filter tables" hidden>
+<label>Search<input type="search" id="query" placeholder="Try switchMap, queue or rxjs-cf" autocomplete="off"></label>
+<label>Topic<select id="topic"><option value="">All topics</option></select></label>
+<label>Related links<select id="format"><option value="">All entries</option><option value="web">Interactive web</option><option value="download">HTML download</option></select></label>
+<button type="button" id="reset">Reset</button>
+</nav>
+<div class="summary"><output aria-live="polite"></output><span>To download HTML, right-click and choose “Save link as”.</span></div>
+<table aria-label="RxJS insight tables">
+<thead><tr><th scope="col">Table on GitHub</th><th scope="col">What to compare</th><th scope="col">Related links</th></tr></thead>
+<!-- inventory:start -->
+<tbody>
+  <tr><th scope="rowgroup" colspan="3">Featured tables</th></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-composable-behaviors/blob/main/operator-names.md" target="_blank" rel="noopener noreferrer">Composable Behaviors</a><small>rxjs-composable-behaviors</small></th><td><strong>Original name → New name → Behavior.</strong> Read the 114 names in either direction. Cover the hint and predict what <code>switchMapAll</code> does.</td><td><a href="https://github.com/hansschenker/rxjs-composable-behaviors/blob/main/operator-names.md#value-based-operators" target="_blank" rel="noopener noreferrer">61 value-based</a> <a href="https://github.com/hansschenker/rxjs-composable-behaviors/blob/main/operator-names.md#time-based-operators" target="_blank" rel="noopener noreferrer">53 time-based</a> <a href="https://github.com/hansschenker/rxjs-composable-behaviors/blob/main/operator-names.md#selected-configurations" target="_blank" rel="noopener noreferrer">10 configurations</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-vocabulary/blob/main/family-strategy-parameter/RxJS-Family-Strategy-Parameter.md" target="_blank" rel="noopener noreferrer">Family → Strategy → Parameter</a><small>rxjs-vocabulary</small></th><td>Explore 11 families, 55 strategies and 15 parameter categories. Compare what <code>5</code> means in <code>bufferCount(5)</code> and <code>take(5)</code>.</td><td><a href="https://netxpert.ch/rxjs-vocabulary/" target="_blank" rel="noopener noreferrer">Interactive</a> <a href="https://github.com/hansschenker/rxjs-vocabulary/raw/refs/heads/main/family-strategy-parameter/RxJS-Family-Strategy-Parameter.html" target="_blank" rel="noopener noreferrer">Download HTML</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/main/chapters/04-first-principles.md#does-the-family-have-to-come-first" target="_blank" rel="noopener noreferrer">Family → Policy → Parameterization</a><small>rxjs-deep-dive-book-gpt</small></th><td><strong>Behavior = Family + Policy + Parameterization.</strong> Find “Our first naming experiment” and compare the four Flatten policies.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-redesign/blob/main/research/RD-07-RESPONSIBILITY-AREAS.md#five-levels-three-practical-examples" target="_blank" rel="noopener noreferrer">Responsibility → invariant</a><small>rxjs-operator-redesign</small></th><td>RD-07 puts Take, Buffer and Flatten side by side. Follow the five levels to see how a limit of three becomes a testable property.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-rsm/blob/main/README.md#3-the-reactive-semantic-matrix" target="_blank" rel="noopener noreferrer">Reactive Semantic Matrix</a><small>rxjs-rsm</small></th><td>Compare topology, sensitivity, family, parameter, policy, type and notation. Expand the implementation key to find the RxJS names.</td><td><a href="https://github.com/hansschenker/rxjs-rsm/blob/main/README.md#7-flattening" target="_blank" rel="noopener noreferrer">Flattening</a> <a href="https://github.com/hansschenker/rxjs-rsm/blob/main/README.md#sensitivity--the-two-fundamental-dimensions" target="_blank" rel="noopener noreferrer">Sensitivity</a></td></tr>
+</tbody>
+<tbody>
+  <tr><th scope="rowgroup" colspan="3">Names and behavior</th></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/main/chapters/composable-behaviors.md#one-table-two-directions" target="_blank" rel="noopener noreferrer">One table, two directions</a><small>rxjs-deep-dive-book-gpt</small></th><td>Read from an operator to a prediction, then from a requirement back to an operator. Which input should trigger <code>withLatestFrom</code>?</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-composable-behaviors/blob/main/naming-rules.md" target="_blank" rel="noopener noreferrer">On, When and By</a><small>rxjs-composable-behaviors</small></th><td>Separate the event that triggers a decision, the function that supplies a Control Source and the criterion that guides it.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-composable-behaviors/blob/main/README.md#build-a-name" target="_blank" rel="noopener noreferrer">Map and All</a><small>rxjs-composable-behaviors</small></th><td>Read across to add projection, or down to change the concurrency policy. Compare <code>switchAll</code> with the proposed <code>switchMapAll</code>.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-renaming/blob/main/practical-naming.md#naming-test" target="_blank" rel="noopener noreferrer">Practical Naming Test</a><small>rxjs-operator-renaming</small></th><td>Compare 114 RxJS names with an earlier proposal built from roots, modifiers and input forms.</td><td><a href="https://netxpert.ch/rxjs-operator-renaming/#test" target="_blank" rel="noopener noreferrer">Interactive</a> <a href="https://github.com/hansschenker/rxjs-operator-renaming/raw/refs/heads/main/index.html" target="_blank" rel="noopener noreferrer">Download HTML</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-renaming/blob/main/naming-lessons.md#behavioral-roots" target="_blank" rel="noopener noreferrer">62 behavioral roots</a><small>rxjs-operator-renaming</small></th><td>What action does the name describe? Which variation applies? What must the caller supply?</td><td><a href="https://github.com/hansschenker/rxjs-operator-renaming/blob/main/naming-lessons.md#modifiers" target="_blank" rel="noopener noreferrer">14 modifiers</a> <a href="https://github.com/hansschenker/rxjs-operator-renaming/blob/main/naming-lessons.md#input-forms" target="_blank" rel="noopener noreferrer">16 input forms</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-navigator/blob/main/README.md#name-grammar-verb--suffix" target="_blank" rel="noopener noreferrer">Verb × suffix</a><small>rxjs-operator-navigator</small></th><td>Read the verb for the action and the suffix for what controls it. Compare count, clock and signal boundaries in the grid.</td><td><a href="https://netxpert.ch/rxjs-operator-navigator/" target="_blank" rel="noopener noreferrer">Interactive</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-userfriendly/blob/main/README.md#names" target="_blank" rel="noopener noreferrer">User-friendly names</a><small>rxjs-userfriendly</small></th><td>Compare <code>firstEvery</code> and <code>firstAndLastEvery</code> to see which <code>throttleTime</code> configuration a proposed name describes.</td><td><a href="https://netxpert.ch/rxjs-userfriendly/" target="_blank" rel="noopener noreferrer">Interactive</a></td></tr>
+</tbody>
+<tbody>
+  <tr><th scope="rowgroup" colspan="3">Choosing an operator</th></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/main/lessons/09-theme-based-teaching.md#21-main-themes" target="_blank" rel="noopener noreferrer">21 teaching themes</a><small>rxjs-deep-dive-course-gpt</small></th><td>Start with a question such as “What must be remembered?” Compare <code>scan</code>, <code>reduce</code>, <code>pairwise</code>, <code>mergeScan</code> and <code>switchScan</code>.</td><td><a href="https://github.com/hansschenker/rxjs-deep-dive-course-gpt/raw/refs/heads/main/labs/09/Theme-Cards.html" target="_blank" rel="noopener noreferrer">Download practice cards</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-55-strategies/blob/main/STRATEGIES.md" target="_blank" rel="noopener noreferrer">55 strategy decision tables</a><small>rxjs-55-strategies</small></th><td>Start with a decision. Does a Batch close after a count, a duration or a signal? Follow the row to the operator choices.</td><td><a href="https://github.com/hansschenker/rxjs-55-strategies/blob/main/README.md#strategy-first-teaching" target="_blank" rel="noopener noreferrer">Family overview</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-55-strategies/blob/main/OPERATOR-INDEX.md" target="_blank" rel="noopener noreferrer">Primary and participating strategies</a><small>rxjs-55-strategies</small></th><td>Look up an operator and see which other strategies help explain it. Why can <code>auditTime</code> update its pending value without starting another duration?</td><td><a href="https://github.com/hansschenker/rxjs-55-strategies/blob/main/OPERATOR-INDEX.md#why-participating-strategies-matter" target="_blank" rel="noopener noreferrer">Reasons</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-cse-glossary/blob/main/OPERATORS.md" target="_blank" rel="noopener noreferrer">Operator → behavior → card</a><small>rxjs-cse-glossary</small></th><td>Find a public operator, its strategy, aliases and supporting review. The 114 names lead to 110 teaching cards.</td><td><a href="https://netxpert.ch/rxjs-cse-glossary/operators.html" target="_blank" rel="noopener noreferrer">Interactive</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-redesign/blob/main/research/RD-04-FUNDAMENTAL-FAMILIES.md#2-design--candidate-family-map" target="_blank" rel="noopener noreferrer">34 candidate families</a><small>rxjs-operator-redesign</small></th><td>Compare proposed family boundaries with the policy choices, parameters and contracts in the full table.</td><td><a href="https://github.com/hansschenker/rxjs-operator-redesign/blob/main/research/family-candidates.tsv" target="_blank" rel="noopener noreferrer">Full table</a> <a href="https://github.com/hansschenker/rxjs-operator-redesign/blob/main/research/RD-07-RESPONSIBILITY-AREAS.md#eight-responsibility-areas" target="_blank" rel="noopener noreferrer">Eight responsibility areas</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operators-documentation/blob/main/docs/operator-trees/a4-edition.md#the-fifteen-root-behaviors" target="_blank" rel="noopener noreferrer">Operator Trees printable tables</a><small>rxjs-operators-documentation</small></th><td>Compare root behaviors, recurring choices and the effect of an empty source in the A4 reference.</td><td><a href="https://github.com/hansschenker/rxjs-operators-documentation/blob/main/docs/operator-trees/a4-edition.md#trigger-kind-matrix" target="_blank" rel="noopener noreferrer">Trigger matrix</a> <a href="https://netxpert.ch/rxjs-operator-trees/" target="_blank" rel="noopener noreferrer">Interactive explorer</a></td></tr>
+</tbody>
+<tbody>
+  <tr><th scope="rowgroup" colspan="3">Dataflow and types</th></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-cf/blob/main/docs/CF-24.md#five-structures" target="_blank" rel="noopener noreferrer">Five workflow structures</a><small>rxjs-cf</small></th><td>Find Line, Branch, Loop, Split and Join in one paginated search. Which part cancels stale work and which shares results?</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-tdt/blob/main/README.md#4-the-pattern-catalogue" target="_blank" rel="noopener noreferrer">Ten typed topologies</a><small>rxjs-tdt</small></th><td>Compare the number of stream connections with the type of payload. Buffering and windowing both have one input and one outer output.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-visual-grammar/blob/main/README.md#combinator-family--fixed-and-flexible-dataflows" target="_blank" rel="noopener noreferrer">Static and dynamic combinators</a><small>rxjs-visual-grammar</small></th><td>Compare <code>merge</code> with <code>mergeMap</code>. Are the input streams supplied upfront or chosen as outer values arrive?</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-topology-policy/blob/main/ATLAS.md" target="_blank" rel="noopener noreferrer">Operator → topology → policies</a><small>rxjs-topology-policy</small></th><td>Start with a pipeable name. Read its flow structure and the policies that determine what reaches the observer.</td><td><a href="https://github.com/hansschenker/rxjs-topology-policy/blob/main/ATLAS.md#policy-dictionary" target="_blank" rel="noopener noreferrer">Policy dictionary</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-type-notation/blob/main/docs/reference/operators.md#arrays-and-inner-streams" target="_blank" rel="noopener noreferrer">Arrays and inner streams</a><small>rxjs-type-notation</small></th><td><code>bufferCount</code> releases an array when a Batch closes. <code>windowCount</code> exposes a live Window when it opens.</td><td><a href="https://github.com/hansschenker/rxjs-type-notation/blob/main/docs/reference/operators.md#flattening-policies" target="_blank" rel="noopener noreferrer">Flattening signatures</a> <a href="https://github.com/hansschenker/rxjs-operator-redesign/raw/refs/heads/main/research/rd-06-batches.html" target="_blank" rel="noopener noreferrer">Download grouping lab</a></td></tr>
+</tbody>
+<tbody>
+  <tr><th scope="rowgroup" colspan="3">Time and control</th></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-minimal/blob/main/docs/MIN-19.md#intuition--when-do-we-read-the-dial" target="_blank" rel="noopener noreferrer">When is a parameter read?</a><small>rxjs-minimal</small></th><td>Read the same dial at definition, at subscription or for each apple. The three runs accept all apples, none, or just B.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-cf/blob/main/docs/CF-19.md#origins-of-control-signals" target="_blank" rel="noopener noreferrer">Origins of Control Signals</a><small>rxjs-cf</small></th><td>Compare six origins. A Branch completing advances a <code>concatMap</code> queue. The source completing lets <code>reduce</code> publish its result.</td><td><a href="https://github.com/hansschenker/rxjs-cf/blob/main/docs/CF-19.md#what-can-act-as-a-control-signal" target="_blank" rel="noopener noreferrer">More receivers</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-redesign/blob/main/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#one-control-value-six-decisions" target="_blank" rel="noopener noreferrer">One control value, six decisions</a><small>rxjs-operator-redesign</small></th><td>Send <code>false</code> twice. Compare when <code>takeUntil</code> stops, <code>skipUntil</code> opens, <code>buffer</code> releases a Batch and <code>distinct</code> forgets keys.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-redesign/blob/main/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#f25--which-event-releases-the-pending-value" target="_blank" rel="noopener noreferrer">Four time policies on one clock</a><small>rxjs-operator-redesign</small></th><td>The source completes at 4 ms. Debounce releases B at 4 ms, audit waits until 6 ms, throttle has sent A and sample completes before its first tick.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-rsn/blob/main/README.md#135-temporal-operator-family" target="_blank" rel="noopener noreferrer">Temporal notation</a><small>rxjs-rsn</small></th><td>Compare the same duration across <code>debounceTime</code>, <code>auditTime</code>, <code>throttleTime</code> and <code>sampleTime</code>. What event releases the value?</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-tof/blob/main/README.md#8-important-parameterization-variants" target="_blank" rel="noopener noreferrer">Timing options</a><small>rxjs-tof</small></th><td>Compare all four leading and trailing combinations of <code>throttleTime</code>, then distinguish the first and subsequent deadlines in <code>timeout</code>.</td><td><a href="https://github.com/hansschenker/rxjs-tof/blob/main/README.md#1-explicit-clock-and-scheduler-operators" target="_blank" rel="noopener noreferrer">Clock and scheduler</a> <a href="https://github.com/hansschenker/rxjs-tof/blob/main/README.md#2-notifier-controlled-temporal-operators" target="_blank" rel="noopener noreferrer">Notifier control</a></td></tr>
+</tbody>
+<tbody>
+  <tr><th scope="rowgroup" colspan="3">Concurrency and sharing</th></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-composable-behaviors/blob/main/README.md#predict-a-run" target="_blank" rel="noopener noreferrer">Four flattening policies</a><small>rxjs-composable-behaviors</small></th><td><code>Ber</code> is still running when <code>Bern</code> arrives. When do <code>mergeMap</code>, <code>concatMap</code>, <code>switchMap</code> and <code>exhaustMap</code> call the projection? Which replies reach the reader?</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-cf/blob/main/docs/CF-31.md#three-experiments" target="_blank" rel="noopener noreferrer">Queue scope</a><small>rxjs-cf</small></th><td>A global queue and a queue per station finish with the same display. Basel starts at 300 ms in one and 30 ms in the other.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/main/lessons/earthquakes.md#eight-browser-experiments" target="_blank" rel="noopener noreferrer">Earthquakes experiment grid</a><small>rxjs-deep-dive-course-gpt</small></th><td>Does <code>concatAll</code> queue the work or only the connection? Change when lookups start, then close the reader at 120 ms.</td><td><a href="https://netxpert.ch/rxjs-deep-dive-course-gpt/earthquakes/" target="_blank" rel="noopener noreferrer">Interactive lab</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-rag/blob/main/docs/SRC-04.md#two-inputs-five-results" target="_blank" rel="noopener noreferrer">Two inputs, five results</a><small>rxjs-rag</small></th><td>Compare <code>combineLatest</code>, <code>forkJoin</code>, <code>zip</code>, <code>merge</code> and <code>concat</code> on two on-demand sources. Which input triggers delivery?</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-rku/blob/main/README.md#src-04--static-coordination" target="_blank" rel="noopener noreferrer">Two live sensors</a><small>rxjs-rku</small></th><td>Repeat the five coordination choices with live inputs and no replay. <code>concat</code> connects to the second sensor too late to receive X.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-minimal/blob/main/docs/MIN-10.md#specification" target="_blank" rel="noopener noreferrer">Sharing, replay and reset</a><small>rxjs-minimal</small></th><td>Track three readers and count sensor connections. After completion, does the next reader restart the sensor or receive the saved value from <code>shareReplay(1)</code>?</td><td></td></tr>
+</tbody>
+<tbody>
+  <tr><th scope="rowgroup" colspan="3">Composition and verification</th></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-cf/blob/main/docs/CF-20.md#which-receiver-gets-completion" target="_blank" rel="noopener noreferrer">Which receiver gets completion?</a><small>rxjs-cf</small></th><td>When the stop signal emits <code>false</code>, placing <code>takeUntil</code> before <code>reduce</code> releases 5. Reversing them completes without a total.</td><td><a href="https://github.com/hansschenker/rxjs-cf/raw/refs/heads/main/examples/CF-20.html" target="_blank" rel="noopener noreferrer">Download timeline</a></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-redesign/blob/main/research/RD-08-OPERATOR-COMPOSITION.md#what-can-this-operator-observe" target="_blank" rel="noopener noreferrer">Order and visibility</a><small>rxjs-operator-redesign</small></th><td>Move <code>filter</code> across <code>timeout</code>. Both pipelines emit zero readings. Only one times out. Then compare Snake and server-side pagination.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-fpm/blob/main/docs/configuration-catalog.md#retryconfig" target="_blank" rel="noopener noreferrer">Ten configuration interfaces</a><small>rxjs-fpm</small></th><td>Match native fields to proposed functions. One <code>retry</code> delay field can specify a fixed wait or a factory for a retry signal.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-algebra-of-programming/blob/main/chapters/ALG-10.md#1-the-algebra-already-implemented-in-rxjs" target="_blank" rel="noopener noreferrer">Algebra inside RxJS</a><small>rxjs-algebra-of-programming</small></th><td>Follow the implementation links from <code>count</code>, <code>min</code>, <code>max</code> and <code>toArray</code> to <code>reduce</code>. What does each specialization supply?</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-cf/blob/main/docs/CF-28.md#ten-conditional-laws" target="_blank" rel="noopener noreferrer">Ten conditional laws</a><small>rxjs-cf</small></th><td>When can two <code>take</code> limits collapse to the smaller one? Check the assumptions and the observations each replacement preserves.</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-redesign/blob/main/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#twelve-families" target="_blank" rel="noopener noreferrer">Twelve families and their invariants</a><small>rxjs-operator-redesign</small></th><td>Follow each decision to a policy type, a usage example and a property test. Which history makes a value a duplicate?</td><td></td></tr>
+  <tr><th scope="row"><a href="https://github.com/hansschenker/rxjs-operator-specs/blob/main/CATALOGUE.md#pipeable-exports" target="_blank" rel="noopener noreferrer">Operator specifications</a><small>rxjs-operator-specs</small></th><td>Look up an export by behavioral intent and follow its family link to the specification. Compare what opens the duration in <code>audit</code> and <code>auditTime</code>.</td><td></td></tr>
+</tbody>
+<!-- inventory:end -->
+</table>
+<p id="empty" hidden>No matching tables. Try fewer words or reset the filters.</p>
+<footer><span>Hans Schenker and ChatGPT (OpenAI)</span><span>Use original RxJS names in code. Other names are teaching proposals.</span></footer>
+</main>
+<script>
+const table = document.querySelector('table')
+const query = document.querySelector('#query')
+const topic = document.querySelector('#topic')
+const format = document.querySelector('#format')
+const normalize = text => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+const sections = Array.from(table.tBodies, body => {
+  const title = body.rows[0].textContent
+  topic.add(new Option(title, title))
+  const items = Array.from(body.rows).slice(1).map(row => ({
+    row,
+    repository: row.querySelector('small').textContent,
+    text: normalize([title, ...Array.from(row.querySelectorAll('th a,small,td'), cell => cell.textContent)].join(' ')),
+    web: Boolean(row.querySelector('a[href^="https://netxpert.ch/"]')),
+    download: Boolean(row.querySelector('a[href*="/raw/"][href$=".html"]'))
+  }))
+  return {body, title, items}
+})
+const total = sections.reduce((n, group) => n + group.items.length, 0)
+function filterTables() {
+  const words = normalize(query.value).split(' ').filter(Boolean)
+  const repositories = new Set()
+  let count = 0
+  for (const {body, title, items} of sections) {
+    const before = count
+    for (const item of items) {
+      item.row.hidden = Boolean((topic.value && topic.value !== title) ||
+        (format.value && !item[format.value]) || !words.every(word => item.text.includes(word)))
+      if (!item.row.hidden) {
+        count++
+        repositories.add(item.repository)
+      }
+    }
+    body.hidden = count === before
+  }
+  document.querySelector('output').textContent = count + ' of ' + total + ' entries · ' +
+    repositories.size + (repositories.size === 1 ? ' repository' : ' repositories')
+  table.hidden = count === 0
+  document.querySelector('#empty').hidden = count > 0
+}
+query.addEventListener('input', filterTables)
+for (const select of [topic, format]) select.addEventListener('change', filterTables)
+document.querySelector('#reset').addEventListener('click', () => {
+  query.value = topic.value = format.value = ''
+  filterTables()
+  query.focus()
+})
+document.querySelector('nav').hidden = false
+filterTables()
+</script>
+</body>
+</html>
